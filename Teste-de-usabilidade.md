@@ -6,7 +6,7 @@ Objetivos:
 - Como o usuário consulta os feedbacks do recurso pesquisado.
 
 Tarefas/Perguntas:
-- Você tem que encontrar um recurso de dificuldade fácil, o que você faz?
+- Você tem que encontrar um recurso de dificuldade fácil em português, o que você faz?
 - Você encontrou o recurso que queria, como você verifica se esse recurso é realmente adequado para você?
 - Você está satisfeito com o recurso encontrado, como você acessa ele?
 
