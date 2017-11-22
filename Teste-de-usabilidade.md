@@ -20,3 +20,17 @@ Queixas:
 Sugestões:
 Problemas:
 Comentários:
+
+
+# Resultados:
+O teste foi aplicado com 5 usuários, com perfil diferenciado, visando encontrar dificuldades em geral na utilização da aplicação.
+
+- Os 5 usuários conseguiram realizar a primeira tarefa.
+
+- Os 5 usuários realizaram a segunda tarefa sem problemas.
+
+- Apenas 2 usuários conseguiram efetivamente acessar o recurso que estavam interessados. Esses relataram dificuldade em encontrar o link de acesso do recurso. Os demais não conseguiram acessar o recurso.
+
+Outros comentários feitos: problemas de idioma, como mistura de inglês com português.
+
+Será implementado melhorias que corrigem tais problemas e novos testes serão realizados com usuários com perfil melhor definido até a apresentação final.
